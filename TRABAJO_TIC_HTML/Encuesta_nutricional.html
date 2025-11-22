@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NutriSalud</title>
+  <link rel="stylesheet" href="styles_encuesta.css">
+</head>
+
+<body>
+  <header>
+    <a href="NutriSalud.html"><img src="nutrisalud.png" alt="Logo NutriSalud" class="logo"></a>
+    <nav>
+      <button class="menu-toggle" id="menu-toggle">
+        <div></div>
+        <div></div>
+        <div></div>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="NutriSalud.html">Inicio</a></li>
+        <li><a href="Sobre_Nosotros.html">Sobre nosotros</a></li>
+        <li><a href="Contáctanos.html">Contáctanos</a></li>
+        <li><a href="Etiqueta.html">Información sobre tu etiqueta</a></li>
+        <li><a href="Encuesta_nutricional.html">Encuesta nutricional</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  
+  <section class="encuesta">
+    <h1>Encuesta de hábitos alimenticios</h1>
+    <p>Completa esta breve encuesta para conocerte mejor y ofrecerte una recomendación personalizada.</p>
+
+    <form class="form-encuesta">
+      
+      <label>Nombre y apellidos:</label>
+      <input type="text" name="nombre" placeholder="Tu nombre completo" required>
+
+      <label>Edad:</label>
+      <input type="number" name="edad" min="10" max="100" required>
+
+      <label>Sexo:</label>
+      <select name="sexo" required>
+        <option value="">Selecciona...</option>
+        <option value="mujer">Mujer</option>
+        <option value="hombre">Hombre</option>
+        <option value="otro">Prefiero no decirlo</option>
+      </select>
+
+      
+      <label>¿Cuántas comidas principales realizas al día?</label>
+      <select name="comidas_dia" required>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5_o_mas">5 o más</option>
+      </select>
+
+      <label>¿Con qué frecuencia consumes frutas y verduras?</label>
+      <select name="frutas_verduras" required>
+        <option value="nunca">Casi nunca</option>
+        <option value="pocas_veces">1-2 veces por semana</option>
+        <option value="regularmente">A diario</option>
+        <option value="siempre">Varias veces al día</option>
+      </select>
+
+      <label>¿Sueles beber agua con regularidad?</label>
+      <select name="agua" required>
+        <option value="poca">Menos de 1L al día</option>
+        <option value="media">Entre 1L y 2L al día</option>
+        <option value="mucha">Más de 2L al día</option>
+      </select>
+
+      <label>¿Con qué frecuencia realizas actividad física?</label>
+      <select name="actividad" required>
+        <option value="nunca">Nunca</option>
+        <option value="poco">1-2 veces por semana</option>
+        <option value="regular">3-4 veces por semana</option>
+        <option value="constante">A diario</option>
+      </select>
+
+      <label>¿Cuál es tu principal objetivo?</label>
+      <select name="objetivo" required>
+        <option value="">Selecciona...</option>
+        <option value="bajar_peso">Bajar de peso</option>
+        <option value="ganar_masa">Ganar masa muscular</option>
+        <option value="mejorar_salud">Mejorar mi salud</option>
+        <option value="rendimiento">Aumentar mi rendimiento deportivo</option>
+      </select>
+
+      <label>¿Tienes alguna alergia o intolerancia alimentaria?</label>
+      <input type="text" name="alergias" placeholder="Ej: gluten, lactosa, frutos secos...">
+
+      <label>Describe brevemente tu desayuno habitual:</label>
+      <textarea name="desayuno" rows="3" placeholder="Ej: café con leche y tostadas..."></textarea>
+
+      <button type="submit" class="hero-btn">Enviar respuestas</button>
+    </form>
+  </section>
+
+ 
+  <section class="final">
+    <div class="final-contenido">
+      <h1>Te estamos esperando</h1>
+      <p>
+        Si vives en Ponferrada y buscas un cambio real en tu alimentación, este es tu momento.
+        Reserva tu primera cita con nuestros nutricionistas y empieza a mejorar tu salud hoy mismo.
+      </p>
+      <a href="Contáctanos.html" class="hero-btn">Reserva con nosotros</a>
+    </div>
+  </section>
+
+  
+  <section class="datos_finales">
+    <img src="nutrisalud.png" alt="Logo NutriSalud" class="logo">
+    <div class="texto">
+      <p>Av. Astorga, 15, 24401 Ponferrada, León</p>
+      <p>987 44 20 00</p>
+      <p>info@nutrisalud-ponferrada.es</p>
+    </div>
+  </section>
+
+  
+  <section class="pie_pagina">
+    <p>© 2025 NutriSalud — Todos los derechos reservados.</p>
+  </section>
+
+  
+  <script>
+    
+    const menuToggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    
+    document.querySelector('.form-encuesta').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('¡Gracias por completar la encuesta! Tus respuestas han sido enviadas.');
+      this.reset();
+    });
+  </script>
+</body>
+</html>

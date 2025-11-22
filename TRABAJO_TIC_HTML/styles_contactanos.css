@@ -1,0 +1,284 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+header {
+  width: 100%;
+  background-color: white;
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 0;
+  border-bottom: 1px solid #ccc;
+  position: fixed; 
+  z-index: 1000;
+}
+
+.logo {
+  height: 100px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.nav-links {
+  display: none;
+  position: absolute;
+  top: 60px;
+  right: 0;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  list-style: none;
+  padding: 10px;
+  margin: 0;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: rgb(19, 95, 1);
+  font-weight: bold;
+  font-family: Calibri, sans-serif;
+}
+
+.nav-links a:hover {
+  color: gray;
+}
+
+.menu-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  padding: 20px;
+}
+
+.menu-toggle div {
+  width: 25px;
+  height: 3px;
+  background-color: rgb(19, 95, 1);
+  border-radius: 2px;
+  transition: 0.3s;
+}
+
+.nav-links.active {
+  display: flex;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+
+.contacto-ubicacion {
+  background-color: #ffffff;
+  color: #1b5e20;
+  text-align: center;
+  padding: 120px 20px 40px;
+  border-top: 2px solid #1b5e20;
+}
+
+.contacto-ubicacion h1 {
+  font-size: 2.2em;
+  margin-bottom: 10px;
+}
+
+.contacto-ubicacion h2 {
+  font-size: 1.3em;
+  font-weight: normal;
+}
+
+.contacto {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  background-color: #ffffff;
+  padding: 60px 10%;
+  color: #1b5e20;
+  gap: 40px;
+}
+
+.info-contacto {
+  flex: 1;
+  min-width: 300px;
+}
+
+.info-contacto h2 {
+  font-size: 1.8em;
+  margin-bottom: 20px;
+  color: #1b5e20;
+}
+
+.info-contacto .item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.info-contacto .icono {
+  background-color: #c8e6c9;
+  color: #1b5e20;
+  border-radius: 50%;
+  font-size: 20px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 15px;
+}
+
+.info-contacto h3 {
+  margin: 0;
+  font-size: 1.1em;
+  color: #1b5e20;
+}
+
+.info-contacto p {
+  margin: 4px 0 0;
+  line-height: 1.5;
+}
+
+.ubicacion {
+  flex: 1;
+  min-width: 300px;
+}
+
+.ubicacion h2 {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.tipo-consulta {
+  background-color: #f0f0f0; 
+  border-radius: 15px;      
+  padding: 30px;
+  margin: 60px auto;
+  max-width: 600px;         
+  text-align: center;
+  font-family: Arial, sans-serif;
+  color: #333;              
+}
+
+.tipo-consulta h2 {
+  color: #000;              
+  font-size: 1.8em;
+  margin-bottom: 15px;
+}
+
+.tipo-consulta p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  margin: 8px 0;
+}
+
+.final {
+  background-color: #a8e6a2; 
+  text-align: center;
+  font-family: Arial, sans-serif;
+  padding: 50px 20;
+  color: #1b5e20;
+}
+
+.final-contenido {
+  max-width: 600px; 
+  margin: 0 auto; 
+  background: #a8e6a2; 
+  border-radius: 15px; 
+  padding: 20px 40px;
+}
+
+.final h1 {
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+.final p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.hero-btn {
+  background-color: #ffffff !important;
+  color: #1b5e20 !important;
+  border: 2px solid #1b5e20 !important;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: Arial, sans-serif;
+  display: inline-block;
+}
+
+.hero-btn:hover {
+  background-color: #81c784 !important;
+  color: #ffffff !important;
+  border-color: #81c784 !important;
+}
+
+.datos_finales {
+  display: grid;
+  grid-template-columns: 1fr 1fr; 
+  align-items: center; 
+  background-color: #000000; 
+  color: #ffffff; 
+  width: 100%;
+  margin: 0;
+  padding: 0 40px; 
+  border-top: 2px solid #ffffff;
+  box-sizing: border-box;
+}
+
+
+.datos_finales .logo {
+  width: 180px; 
+  height: auto;
+  justify-self: start; 
+}
+
+
+.datos_finales .texto {
+  justify-self: end; 
+  text-align: right;
+  max-width: 600px;
+  font-family: Arial, sans-serif;
+}
+
+.datos_finales .texto p {
+  margin: 6px 0;
+  line-height: 1.5;
+}
+
+
+.pie_pagina {
+  background-color: #000000;
+  color: #ffffff;
+  text-align: center;
+  padding: 10px 0;
+  margin: 0;
+  border-top: 1px solid #ffffff; 
+  font-family: Arial, sans-serif;
+  font-size: 0.9em;
+  margin:
+
+}
+  </style>
+  

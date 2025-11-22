@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NutriSalud</title>
+  <link rel="stylesheet" href="styles_etiqueta.css">
+   </head>
+<body>
+  <header>
+    <a href="NutriSalud.html"><img src="nutrisalud.png" alt="Logo NutriSalud" class="logo"></a>
+    <nav>
+      <button class="menu-toggle" id="menu-toggle">
+        <div></div>
+        <div></div>
+        <div></div>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="NutriSalud.html">Inicio</a></li>
+        <li><a href="Sobre_Nosotros.html">Sobre Nosotros</a></li>
+        <li><a href="Contáctanos.html">Contáctanos</a></li>
+        <li><a href="Etiqueta.html">Información sobre tu etiqueta</a></li>
+        <li><a href="Encuesta_nutricional.html">Encuesta nutricional</a></li>
+      </ul>
+    </nav>
+ </header>
+
+ <section class="introducción">
+    <h1>Lector de etiqueta</h1>
+    <p>Herramienta digital que nuestro equipo ha diseñado para que los pacientes conozcan lo que están comiendo</p>
+ </section>
+ <section class="lector-etiquetas">
+  <p>Introduce el código de barras del producto que quieras analizar:</p>
+
+  <input type="text" id="producto" placeholder="Ejemplo: 8410076470912'">
+  <button id="buscar">Buscar producto</button>
+
+  <div id="resultado"></div>
+</section>
+
+
+
+<section class="final">
+  <div class="final-contenido">
+    <h1>Te estamos esperando</h1>
+    <p>
+      Si vives en Ponferrada y buscas un cambio real en tu alimentación, este es tu momento.
+      Reserva tu primera cita con nuestros nutricionistas y empieza a mejorar tu salud hoy mismo.
+    </p>
+    <a href="Contáctanos.html" class="hero-btn">Reserva con nosotros</a>
+    <a href="Encuesta_nutricional.html" class="hero-btn">Conoce tus hábitos</a>
+  </div>
+</section>
+<section class="datos_finales">
+  <img src="nutrisalud.png" alt="Logo NutriSalud" class="logo">
+  
+  <div class="texto">
+    <p>Av. Astorga, 15, 24401 Ponferrada, León</p>
+    <p>987 44 20 00</p>
+    <p>info@nutrisalud-ponferrada.es</p>
+  </div>
+</section>
+
+
+<section class="pie_pagina">
+  <p>© 2025 NutriSalud — Todos los derechos reservados.</p>
+</section>
+<script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+</script>
+
+<script>
+document.getElementById("buscar").addEventListener("click", async function() {
+  const query = document.getElementById("producto").value.trim();
+  const resultado = document.getElementById("resultado");
+
+  if (!query) {
+    resultado.innerHTML = "⚠️ Por favor, introduce un nombre o código de barras.";
+    return;
+  }
+
+  resultado.innerHTML = "🔍 Buscando producto...";
+
+  try {
+    let url = "";
+
+    if (/^\d+$/.test(query)) {
+    
+      url = `https://world.openfoodfacts.org/api/v2/product/${query}.json`;
+    } else {
+     
+      url = `https://world.openfoodfacts.org/cgi/search.pl?search_terms=${encodeURIComponent(query)}&search_simple=1&action=process&json=1&page_size=1`;
+    }
+
+    const response = await fetch(url);
+    const data = await response.json();
+
+    let product = null;
+    if (data.product) {
+      product = data.product;
+    } else if (data.products && data.products.length > 0) {
+      product = data.products[0];
+    }
+
+    if (!product) {
+      resultado.innerHTML = "❌ Producto no encontrado. Intenta con otro nombre o código.";
+      return;
+    }
+
+    const nombre =
+      product.product_name_es ||
+      "Nombre no disponible";
+
+    const marca = product.brands || "Desconocida";
+
+    const ingredientes =
+      product.ingredients_text_es ||
+      "No especificados";
+
+    const nutriscore = product.nutriscore_grade
+      ? product.nutriscore_grade.toUpperCase()
+      : "Sin información";
+
+    resultado.innerHTML = `
+      <h3>${nombre}</h3>
+      <p><strong>Marca:</strong> ${marca}</p>
+      <p><strong>Ingredientes:</strong> ${ingredientes}</p>
+      <p><strong>NutriScore:</strong> ${nutriscore}</p>
+      ${product.image_front_url
+        ? `<img src="${product.image_front_url}" alt="Imagen del producto" style="max-width:200px;border-radius:10px;margin-top:10px;">`
+        : ""}
+    `;
+  } catch (error) {
+    resultado.innerHTML = "⚠️ Error al conectar con la base de datos. Inténtalo de nuevo.";
+    console.error(error);
+  }
+});
+</script>
+
+</body>
+</html>

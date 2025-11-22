@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NutriSalud</title>
+  <link rel="stylesheet" href="styles_contactanos.css">
+</head>
+
+<body>
+  <header>
+    <a href="NutriSalud.html"><img src="nutrisalud.png" alt="Logo NutriSalud" class="logo"></a>
+
+    <nav>
+      <button class="menu-toggle" id="menu-toggle">
+        <div></div>
+        <div></div>
+        <div></div>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="NutriSalud.html">Inicio</a></li>
+        <li><a href="Sobre_Nosotros.html">Sobre nosotros</a></li>
+        <li><a href="Contáctanos.html">Contáctanos</a></li>
+        <li><a href="Etiqueta.html">Información sobre tu etiqueta</a></li>
+        <li><a href="Encuesta_nutricional.html">Encuesta nutricional</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  
+  <section class="contacto-ubicacion">
+    <h1>Contacto y ubicación</h1>
+    <h2>Estamos a tu lado, contáctanos y programa tu primera cita</h2>
+  </section>
+
+  <section class="contacto">
+    <div class="info-contacto">
+      <h2>Información de Contacto</h2>
+
+      <div class="item">
+        <div class="icono">📍</div>
+        <div>
+          <h3>Dirección</h3>
+          <p>Av. Astorga, 15, 24401<br>Ponferrada, León, España</p>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="icono">📞</div>
+        <div>
+          <h3>Teléfono</h3>
+          <p>987 44 20 00<br>Lunes a Viernes: 9:00 - 18:00</p>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="icono">✉️</div>
+        <div>
+          <h3>Email</h3>
+          <p>info@nutrisalud-ponferrada.es<br>Respuesta en 24-48 horas</p>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="icono">🕓</div>
+        <div>
+          <h3>Horarios de Consulta</h3>
+          <p>
+            Lunes a Viernes: 9:00 - 13:00 y 16:00 - 20:00<br>
+            Sábados: 9:00 - 14:00<br>
+            Domingos: Cerrado
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="ubicacion">
+      <h2>Ubicación</h2>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2939.2060485525817!2d-6.5811228999999996!3d42.5509175!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd30ba83017cb225%3A0x2e68df93f26c4c2!2sULE%20-%20Campus%20de%20Ponferrada!5e0!3m2!1ses!2ses!4v1762598673633!5m2!1ses!2ses" 
+      width="600" 
+      height="450" 
+      style="border:0;" 
+      allowfullscreen="" 
+      loading="lazy" 
+      referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </section>
+
+    <section class="tipo-consulta">
+        <h2>Tipos de consultas</h2>
+        <p>Consulta presencial (60 min) - 80€</p>
+        <p>Consulta online (45 min) - 65€</p>
+        <p>Seguimiento (30 min) - 45€</p>
+     <p>Primera consulta incluye plan nutricional</p> 
+    </section>
+
+
+  <section class="final">
+    <div class="final-contenido">
+      <h1>¿Listo para comenzar?</h1>
+      <p>
+        Si vives en Ponferrada y buscas un cambio real en tu alimentación, este es tu momento.
+        Reserva tu primera cita con nuestros nutricionistas y empieza a mejorar tu salud hoy mismo.
+      </p>
+      <a href="tel:+34987442000" class="hero-btn">Llámanos</a>
+      <a href="mailto:info@nutrisalud-ponferrada.es" class="hero-btn">Envíanos un correo</a>
+    </div>
+  </section>
+
+
+  <section class="datos_finales">
+    <img src="nutrisalud.png" alt="Logo NutriSalud" class="logo">
+    <div class="texto">
+      <p>Av. Astorga, 15, 24401 Ponferrada, León</p>
+      <p>987 44 20 00</p>
+      <p>info@nutrisalud-ponferrada.es</p>
+    </div>
+  </section>
+
+ 
+  <section class="pie_pagina">
+    <p>© 2025 NutriSalud — Todos los derechos reservados.</p>
+  </section>
+
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

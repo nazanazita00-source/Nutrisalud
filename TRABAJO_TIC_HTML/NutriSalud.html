@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NutriSalud</title>
+  <link rel="stylesheet" href="styles_nutriasalud.css">
+   </head>
+<body>
+  <header>
+   <a href="NutriSalud.html"><img src="nutrisalud.png" alt="Logo NutriSalud" class="logo"></a>
+    <nav>
+      <button class="menu-toggle" id="menu-toggle">
+        <div></div>
+        <div></div>
+        <div></div>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="NutriSalud.html">Inicio</a></li>
+        <li><a href="Sobre_Nosotros.html">Sobre Nosotros</a></li>
+        <li><a href="Contáctanos.html">Contáctanos</a></li>
+        <li><a href="Etiqueta.html">Información sobre tu etiqueta</a></li>
+        <li><a href="Encuesta_nutricional.html">Encuesta nutricional</a></li>
+      </ul>
+    </nav>
+ </header>
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Una vida saludable comienza con lo que comes</h1>
+      <p>Nutricionistas especializados en diferentes ramas que están dispuestos a ayudarte con un plan nutricional adaptado a tus necesidades.</p>
+      <a href="Contáctanos.html" class="hero-btn">Reserva con nosotros</a>
+      <a href="Encuesta_nutricional.html" class="hero-btn">Conoce tus hábitos</a>
+    </div>
+  </section>
+ <section class="servicios">
+    <div class="servicios">
+      <h1>Conoce nuestros servicios</h1>
+      <p>Ofrecemos diferentes campos dentro de la nutrición que harán que cumplas tus objetivos.</p>
+    
+    <div class="servicios-grid">
+    <div class="servicio">
+      <img src="icono1.png" alt="Servicio 1">
+      <h2>Nutrición deportiva</h2>
+      <p>Planes alimentarios diseñados para mejorar tu rendimiento físico.</p>
+    </div>
+
+    <div class="servicio">
+      <img src="icono2.png" alt="Servicio 2">
+      <h2>Nutrición clínica</h2>
+      <p>Tratamientos personalizados para controlar y prevenir enfermedades.</p>
+    </div>
+
+    <div class="servicio">
+      <img src="icono3.png" alt="Servicio 3">
+      <h2>Nutrición infantil</h2>
+      <p>Hábitos saludables desde la infancia para un crecimiento equilibrado.</p>
+    </div>
+
+    <div class="servicio">
+      <img src="icono4.png" alt="Servicio 4">
+      <h2>Pérdida de peso</h2>
+      <p>Programas nutricionales adaptados a tus necesidades y objetivos.</p>
+    </div>
+    </div>
+  </section>
+   <section class="opiniones">
+  <h1>¿Qué dicen nuestros pacientes?</h1>
+
+  <div class="opiniones-grid">
+    <article class="opinion">
+      <img src="persona1.jpg" alt="Paciente 1" class="foto">
+      <h2>Laura García</h2>
+      <div class="estrellas">★★★★★</div>
+      <p>Gracias a NutriSalud aprendí a comer mejor sin dejar de disfrutar la comida. ¡He mejorado mi energía y bienestar!</p>
+    </article>
+
+    <article class="opinion">
+      <img src="persona2.jpg" alt="Paciente 2" class="foto">
+      <h2>Carlos Pérez</h2>
+      <div class="estrellas">★★★★☆</div>
+      <p>El equipo es muy profesional y cercano. Me ayudaron con un plan nutricional que se adapta a mi ritmo de vida.</p>
+    </article>
+
+    <article class="opinion">
+      <img src="persona3.jpg" alt="Paciente 3" class="foto">
+      <h2>Ana Rodríguez</h2>
+      <div class="estrellas">★★★★★</div>
+      <p>Excelente atención y resultados. Me siento más saludable y motivada. ¡Totalmente recomendados!</p>
+    </article>
+
+    <article class="opinion">
+      <img src="persona4.jpg" alt="Paciente 4" class="foto">
+      <h2>David López</h2>
+      <div class="estrellas">★★★★★</div>
+      <p>Un servicio impecable. Los nutricionistas te acompañan en todo el proceso y los resultados son visibles.</p>
+    </article>
+  </div>
+</section>
+
+<section class="final">
+  <div class="final-contenido">
+    <h1>Te estamos esperando</h1>
+    <p>
+      Si vives en Ponferrada y buscas un cambio real en tu alimentación, este es tu momento.
+      Reserva tu primera cita con nuestros nutricionistas y empieza a mejorar tu salud hoy mismo.
+    </p>
+    <a href="Contáctanos.html" class="hero-btn">Reserva con nosotros</a>
+    <a href="Encuesta_nutricional.html" class="hero-btn">Conoce tus hábitos</a>
+  </div>
+</section>
+<section class="datos_finales">
+  <img src="nutrisalud.png" alt="Logo NutriSalud" class="logo">
+  
+  <div class="texto">
+    <p>Av. Astorga, 15, 24401 Ponferrada, León</p>
+    <p>987 44 20 00</p>
+    <p>info@nutrisalud-ponferrada.es</p>
+  </div>
+</section>
+
+
+<section class="pie_pagina">
+  <p>© 2025 NutriSalud — Todos los derechos reservados.</p>
+</section>
+
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+
+
+
+
+
+
+<button id="chatbot-button">💬</button>
+
+
+<div id="chatbot">
+    <div id="chatbot-messages">
+        <div class="message bot">¡Hola! Soy NutriBot. Puedo ayudarte con información sobre nuestra clínica de nutrición. Hazme cualquier pregunta.</div>
+    </div>
+    <div id="chatbot-input">
+        <input type="text" id="userInput" placeholder="Escribe tu mensaje...">
+        <button onclick="sendMessage()">Enviar</button>
+    </div>
+</div>
+
+<script>
+const chatbotButton = document.getElementById('chatbot-button');
+const chatbot = document.getElementById('chatbot');
+const chatbotMessages = document.getElementById('chatbot-messages');
+
+chatbotButton.addEventListener('click', () => {
+    chatbot.style.display = chatbot.style.display === 'flex' ? 'none' : 'flex';
+});
+
+function sendMessage() {
+    const input = document.getElementById('userInput');
+    const message = input.value.trim();
+    if(message === '') return;
+
+    addMessage(message, 'user');
+    input.value = '';
+    setTimeout(() => botResponse(message), 500);
+}
+
+function addMessage(text, sender) {
+    const msgDiv = document.createElement('div');
+    msgDiv.className = 'message ' + sender;
+    msgDiv.innerText = text;
+    chatbotMessages.appendChild(msgDiv);
+    chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+}
+
+function botResponse(input) {
+    const msg = input.toLowerCase();
+    let response = "Lo siento, no entendí eso. Puedes preguntar sobre horarios, servicios, citas o contacto.";
+
+    if(msg.includes('horario') || msg.includes('abren') || msg.includes('cerrado')) {
+        response = "Nuestros horarios son:\nLunes a Viernes: 9:00 - 13:00 y 16:00 - 20:00\nSábados: 9:00 - 14:00\nDomingos: Cerrado";
+    } 
+    else if(msg.includes('dirección') || msg.includes('ubicación') || msg.includes('llegar')) {
+        response = "Estamos en Av. Astorga, 15, 24401 Ponferrada, León, España.";
+    } 
+    else if(msg.includes('teléfono') || msg.includes('contacto') || msg.includes('llamar')) {
+        response = "Puedes llamarnos al 987 44 20 00 (Lunes a Viernes: 9:00 - 18:00)";
+    } 
+    else if(msg.includes('correo') || msg.includes('email')) {
+        response = "Nuestro correo es info@nutrisalud-ponferrada.es";
+    } 
+    else if(msg.includes('servicios') || msg.includes('consulta') || msg.includes('precio')) {
+        response = "Ofrecemos:\n- Consulta presencial (60 min) - 80€\n- Consulta online (45 min) - 65€\n- Seguimiento (30 min) - 45€\nLa primera consulta incluye plan nutricional.";
+    } 
+    else if(msg.includes('plan') || msg.includes('alimentación') || msg.includes('especial')) {
+        response = "Nuestros planes incluyen nutrición clínica, nutrición pediátrica, nutrición deportiva y pérdida de peso.";
+    } 
+    else if(msg.includes('primera consulta') || msg.includes('llevar')) {
+        response = "Para la primera consulta, trae ropa cómoda, análisis recientes, historial médico, lista de medicamentos y cualquier información sobre tu dieta actual.";
+    }
+
+    addMessage(response, 'bot');
+}
+</script>
+
+
+</body>
+</html>
